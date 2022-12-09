@@ -1,5 +1,5 @@
 # Introducción
-En esta documentación se desarrollará la documentación necesaria para las pruebas del **SEGUNDO** ejercicio teórico.
+En esta documentación se desarrollará la documentación necesaria para las pruebas del **PRIMERO** ejercicio teórico.
 
 
 # Enunciado
