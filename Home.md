@@ -4,7 +4,7 @@ En esta documentación se desarrollará la documentación necesaria para las pru
 
 # Enunciado
 
-## ET.02.00 Problema Segundo Trabajo Teórico
+## ET.02.00 Problema Primer Trabajo Teórico
 
 En este ejercicio, se pide que, en parejas, realicéis el testing correspondiente a cada uno de los tres 
 problemas propuestos al final de este documento.
