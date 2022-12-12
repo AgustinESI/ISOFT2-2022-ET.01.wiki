@@ -1,5 +1,7 @@
 # Introducción
-En esta documentación se desarrollará la documentación necesaria para las pruebas del **PRIMERO** ejercicio teórico.
+En esta documentación se desarrollará la documentación necesaria para las pruebas del **PRIMER** ejercicio teórico.
+
+Trabajo desarrollado por: `Daniel Machuca` y `Eduardo Yergas`
 
 
 # Enunciado
