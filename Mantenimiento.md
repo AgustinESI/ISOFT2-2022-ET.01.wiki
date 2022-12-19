@@ -36,4 +36,4 @@ Tras la ejecución del comando `mvn site:site` obtenemos la siguiente [informaci
 
 | **Pre-Mantenimiento**                     | **Post-Mantenimiento**                    |
 |-------------------------------------------|-------------------------------------------|
-| [Enlace 1](https://daniel-machuca.github.io/) |  |
+| [Enlace 1](https://daniel-machuca.github.io/) | [Enlace 2](https://eduyer.github.io/) |
