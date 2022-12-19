@@ -7,7 +7,7 @@ Tras la ejecución del comando `mvn site:site` obtenemos la siguiente [informaci
 | **ID** | **Plugin** | **Clase**                          | **Error**                                                                                                                                    | **Impacto** | **Prioridad** | **Asignación**           | **Fecha inicio** | **Fecha fin** | **Issue**                                                      |
 |--------|------------|------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------|-------------|---------------|--------------------------|------------------|---------------|----------------------------------------------------------------|
 | 1      | FindBugs   | ISOFT2_2022_ET.ISOFT2_2022_ET.Principal | Found reliance on default encoding in Principal.<static initializer for Principal>(): new java.util.Scanner(InputStream) | Alto        | 2             | Daniel Machuca         | 18-12-2022       | 18-12-2022    | [#2](https://github.com/AgustinESI/ISOFT2-2022-ET.01/issues/2) |
-| 2      | FindBugs   | ISOFT2_2022_ET.ISOFT2_2022_ET.Principal | Possible null pointer dereference of value in ISOFT2_2022_ET.ISOFT2_2022_ET.Main.leerEnteros() on exception path                             | Media       | 3             | Eduardo Yergas|        |     |  |
+| 2      | FindBugs   | ISOFT2_2022_ET.ISOFT2_2022_ET.Principal | Possible null pointer dereference of value in ISOFT2_2022_ET.ISOFT2_2022_ET.Main.leerEnteros() on exception path                             | Media       | 3             | Eduardo Yergas|   19/12/22     |    19/12/22 | [#3](https://github.com/AgustinESI/ISOFT2-2022-ET.01/issues/3) |
 
 
 
