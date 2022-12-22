@@ -31,8 +31,6 @@ Tras la ejecución del comando `mvn site:site` obtenemos la siguiente [informaci
 | 2          | Checkstyle     | \-            | Solucionar los problemas de codificación existentes en la aplicación acorde a los indicados en  la [documentación](https://daniel-machuca.github.io/checkstyle.html) | Alto            | 4                 | Eduardo Yergas |     19/12/22      | 19/12/22        | [#2](https://github.com/AgustinESI/ISOFT2-2022-ET.01/issues/6) |
 
 
-## Mantenimiento adaptativo.
-**Objetivo**: Adaptarse a cambios en el entorno de trabajo
 
 
 # Informe de ejecución
