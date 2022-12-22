@@ -35,6 +35,9 @@ Tras la ejecución del comando `mvn site:site` obtenemos la siguiente [informaci
 **Objetivo**: Adaptarse a cambios en el entorno de trabajo
 
 
+# Informe de ejecución
+
+Tras la realización de los cambios propuestos se hace una ejecución del programa y se vuelve a introducir el comando `mvn site:site` para obtener el enlace que dejamos en la tabla de abajo. El primer enlace es antes del mantenimiento, y el de la derecha como bien indicamos es del post mantenimiento
 | **Pre-Mantenimiento**                     | **Post-Mantenimiento**                    |
 |-------------------------------------------|-------------------------------------------|
 | [Enlace 1](https://daniel-machuca.github.io/) | [Enlace 2](https://eduyer.github.io/) |
